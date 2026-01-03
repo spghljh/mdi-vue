@@ -146,14 +146,14 @@ const summary = ref({
 
 onMounted(async () => {
   try {
-    const res = await axios.get('http://localhost:8083/api/main/summary')
-    
+    const res = await axios.get('/api/main/summary')
     summary.value = res.data
   } catch (error) {
     console.error('API 호출 실패:', error)
   }
 })
 </script>
+
 
 <style>
 @import '../assets/css/main_header.css';
